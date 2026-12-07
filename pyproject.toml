@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi[standard]>=0.165.2",
     "folium>=0.20.0",
     "kiwipiepy>=0.24.1",
     "matplotlib>=3.11.2",
